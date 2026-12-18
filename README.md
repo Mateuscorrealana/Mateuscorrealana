@@ -2,7 +2,7 @@
 
 Desenvolvedor **Front-end e Mobile**, estudante de Engenharia de Software. Crio produtos do zero até a publicação: interface, app, autenticação, banco de dados e pagamentos.
 
-Hoje mantenho o **[TOStudy](https://tostudy.com.br)**, uma plataforma de estudos para Terapia Ocupacional e Fisioterapia, com app Android e site, usuários reais e assinatura paga.
+Sou o criador do **[Reabit](https://reabit.com.br)** (antigo TOStudy), uma plataforma de estudos para Terapia Ocupacional e Fisioterapia, com app Android e site, usuários reais e assinatura paga.
 
 ## 🚀 Sobre mim
 
@@ -32,7 +32,7 @@ Hoje mantenho o **[TOStudy](https://tostudy.com.br)**, uma plataforma de estudos
 
 ## 📌 Projetos em destaque
 
-### 📚 [TOStudy](https://tostudy.com.br) — app e plataforma de estudos
+### 📚 [Reabit](https://reabit.com.br) — app e plataforma de estudos
 
 Plataforma para estudantes de Terapia Ocupacional e Fisioterapia: questões por matéria, simulados, anotações, anatomia em 3D, ranking com XP e plano Premium.
 
@@ -41,7 +41,7 @@ Plataforma para estudantes de Terapia Ocupacional e Fisioterapia: questões por 
 - **Firebase:** login com Google, Firestore com regras de segurança (incluindo limite de XP por tempo contra trapaça)
 - **Pagamentos:** Cloudflare Worker com Stripe (cartão e Pix), RevenueCat para assinaturas da Play Store, webhooks e cron
 
-**Live:** [tostudy.com.br](https://tostudy.com.br)
+**Live:** [reabit.com.br](https://reabit.com.br) · [Google Play](https://play.google.com/store/apps/details?id=com.tostudy.app)
 
 ### 🎬 [StarCine](https://github.com/Mateuscorrealana/StarCine)
 
