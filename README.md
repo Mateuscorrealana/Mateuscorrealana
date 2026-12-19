@@ -2,7 +2,7 @@
 
 Desenvolvedor **Front-end e Mobile**, estudante de Engenharia de Software. Crio produtos do zero até a publicação: interface, app, autenticação, banco de dados e pagamentos.
 
-Sou o criador do **[Reabit](https://reabit.com.br)** (antigo TOStudy), uma plataforma de estudos para Terapia Ocupacional e Fisioterapia, com app Android e site, usuários reais e assinatura paga.
+Sou o criador do **[Reabit](https://reabit.com.br)**, uma plataforma de estudos para Terapia Ocupacional e Fisioterapia, com app Android e site, usuários reais e assinatura paga.
 
 ## 🚀 Sobre mim
 
